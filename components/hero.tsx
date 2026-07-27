@@ -38,9 +38,7 @@ export function Hero() {
           variants={item}
           className="text-balance text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-6xl lg:text-7xl"
         >
-          Engineering Infrastructure.{" "}
-          <span className="text-tech">Coding Platforms.</span>{" "}
-          <span className="text-creative">Designing Visuals.</span>
+          We design and build secure, scalable, and high-performance digital infrastructures that serve as the backbone of modern businesses. From cloud architecture and backend systems to APIs, databases, and enterprise solutions, our engineering ensures maximum reliability, security, and performance.
         </motion.h1>
 
         <motion.p
