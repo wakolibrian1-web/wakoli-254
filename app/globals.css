@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-background: #0a0a0c;
+  --color-foreground: #f5f5f7;
+  --color-muted: #8a8a94;
+  --color-surface: #111114;
+  --color-surface-2: #16161a;
+  --color-border: #232329;
+  --color-tech: #06b6d4;
+  --color-tech-strong: #2563eb;
+  --color-creative: #d97706;
+  --color-whatsapp: #25d366;
+}
+
+:root {
+  --font-geist-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-geist-mono: "Geist Mono", ui-monospace, monospace;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-background);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: color-mix(in oklab, var(--color-tech) 40%, transparent);
+  color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33333b;
+}
+
+/* WhatsApp pulse */
+@keyframes wa-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-whatsapp) 55%, transparent);
+  }
+  70% {
+    box-shadow: 0 0 0 16px color-mix(in oklab, var(--color-whatsapp) 0%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-whatsapp) 0%, transparent);
+  }
+}
+.wa-pulse {
+  animation: wa-pulse 2.4s infinite;
+}
+
+.grain-overlay {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.06) 1px, transparent 0);
+  background-size: 3px 3px;
+}
